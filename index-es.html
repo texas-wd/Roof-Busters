@@ -1,0 +1,610 @@
+<!DOCTYPE html><html class="light" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Roof Busters | Expertos en Techos de Confianza en Houston</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@700&amp;family=Montserrat:wght@700;800;900&amp;family=Work+Sans:wght@400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "asphalt-gray": "#6B757D",
+                        "tertiary-fixed": "#ffd7f5",
+                        "primary-fixed": "#d7eaae",
+                        "secondary": "#8c4f00",
+                        "on-error": "#ffffff",
+                        "timber-tan": "#5C4B32",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#ffdcc0",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#eae8e1",
+                        "secondary-fixed-dim": "#ffb875",
+                        "tertiary-fixed-dim": "#e9b8de",
+                        "surface-tint": "#546434",
+                        "surface": "#fbf9f2",
+                        "background": "#fbf9f2",
+                        "primary-fixed-dim": "#bbce94",
+                        "surface-container": "#efeee7",
+                        "inverse-surface": "#30312c",
+                        "surface-bright": "#fbf9f2",
+                        "on-surface-variant": "#45483d",
+                        "primary": "#364519",
+                        "on-primary-container": "#c2d59a",
+                        "slate-charcoal": "#2C3439",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#bbce94",
+                        "on-primary-fixed": "#141f00",
+                        "primary-container": "#4d5d2e",
+                        "surface-dim": "#dbdad3",
+                        "secondary-container": "#ff9c2c",
+                        "surface-white": "#FFFFFF",
+                        "tertiary": "#583454",
+                        "inverse-on-surface": "#f2f1ea",
+                        "on-tertiary-fixed": "#2f0f2d",
+                        "surface-container-low": "#f5f4ed",
+                        "outline": "#76786c",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#724b6c",
+                        "on-tertiary-container": "#f1bfe6",
+                        "outline-variant": "#c6c8b9",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#6b3b00",
+                        "on-surface": "#1b1c18",
+                        "on-secondary-fixed": "#2d1600",
+                        "on-primary-fixed-variant": "#3d4c1f",
+                        "surface-container-highest": "#e4e3dc",
+                        "on-background": "#1b1c18",
+                        "on-tertiary-fixed-variant": "#5f3a5a",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#693a00",
+                        "surface-variant": "#e4e3dc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "section-padding-mobile": "64px",
+                        "section-padding-desktop": "120px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["IBM Plex Sans"],
+                        "body-lg": ["Work Sans"],
+                        "body-md": ["Work Sans"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "button": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "display-lg": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "800" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "button": ["16px", { "lineHeight": "24px", "fontWeight": "700" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "800" }],
+                        "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "900" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        /* Slide-over menu transition using modern CSS starting-style */
+        #mobile-nav {
+            transform: translateX(100%);
+            transition: transform 0.3s ease, display 0.3s ease allow-discrete, overlay 0.3s ease allow-discrete;
+        }
+        #mobile-nav[open] {
+            transform: translateX(0);
+        }
+        @starting-style {
+            #mobile-nav[open] {
+                transform: translateX(100%);
+            }
+        }
+
+        /* Modal scale transition */
+        #quote-modal {
+            transform: scale(0.9);
+            opacity: 0;
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.3s ease, display 0.3s ease allow-discrete, overlay 0.3s ease allow-discrete;
+        }
+        #quote-modal[open] {
+            transform: scale(1);
+            opacity: 1;
+        }
+        @starting-style {
+            #quote-modal[open] {
+                transform: scale(0.9);
+                opacity: 0;
+            }
+        }
+        
+        #quote-modal::backdrop {
+            background-color: rgba(44, 52, 57, 0);
+            backdrop-filter: blur(0px);
+            transition: background-color 0.3s ease, backdrop-filter 0.3s ease, display 0.3s ease allow-discrete, overlay 0.3s ease allow-discrete;
+        }
+        #quote-modal[open]::backdrop {
+            background-color: rgba(44, 52, 57, 0.6);
+            backdrop-filter: blur(4px);
+        }
+        @starting-style {
+            #quote-modal[open]::backdrop {
+                background-color: rgba(44, 52, 57, 0);
+                backdrop-filter: blur(0px);
+            }
+        }
+
+        /* Toast animation */
+        .toast {
+            animation: slideIn 0.3s ease-out forwards, fadeOut 0.3s ease-in 3.7s forwards;
+            pointer-events: auto;
+        }
+        @keyframes slideIn {
+            from { transform: translateX(120%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        @keyframes fadeOut {
+            from { transform: translateX(0); opacity: 1; }
+            to { transform: translateX(120%); opacity: 0; }
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased overflow-x-hidden pt-20">
+<!-- TopAppBar JSON Component -->
+<header class="bg-surface border-b-2 border-slate-charcoal shadow-sm fixed top-0 w-full z-50 flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[32px]">roofing</span>
+<span class="text-headline-md font-headline-md font-black text-primary tracking-tight uppercase">Roof Busters</span>
+</div>
+<div class="flex items-center gap-4">
+    <!-- Language Toggle -->
+    <a href="index.html" class="flex items-center gap-1 text-primary hover:text-secondary font-label-bold text-label-bold uppercase transition-colors mr-2">
+        <span class="material-symbols-outlined text-xl">language</span>
+        <span>EN</span>
+    </a>
+    <button id="header-quote-btn" class="open-quote-btn bg-secondary-container text-on-secondary-container px-4 py-2 font-button text-button rounded uppercase shadow-[0_2px_0_0_#5C4B32] active:translate-y-[2px] active:shadow-none transition-all hidden md:block">
+        OBTENER COTIZACIÓN
+    </button>
+    <button id="mobile-menu-btn" class="md:hidden text-primary flex items-center justify-center">
+        <span class="material-symbols-outlined text-[32px]">menu</span>
+    </button>
+</div>
+</header>
+
+<!-- Mobile Navigation Drawer -->
+<dialog id="mobile-nav" class="fixed right-0 top-0 h-full w-80 max-w-[85vw] bg-surface border-l-2 border-slate-charcoal p-6 flex flex-col gap-6 shadow-2xl z-50" style="margin: 0; max-height: 100vh;">
+  <div class="flex justify-between items-center pb-4 border-b border-outline-variant">
+    <div class="flex items-center gap-2">
+      <span class="material-symbols-outlined text-primary text-[28px]">roofing</span>
+      <span class="text-headline-md font-headline-md font-black text-primary tracking-tight uppercase text-lg">Roof Busters</span>
+    </div>
+    <button id="close-mobile-menu-btn" class="text-primary flex items-center justify-center p-1 hover:bg-surface-container rounded transition-colors">
+      <span class="material-symbols-outlined text-[28px]">close</span>
+    </button>
+  </div>
+  <nav class="flex flex-col gap-4 text-body-lg font-bold text-slate-charcoal">
+    <a href="#services" class="hover:text-primary transition-colors py-2 border-b border-outline-variant/10">Nuestros Servicios</a>
+    <a href="mailto:info@roofbusterstx.com" class="hover:text-primary transition-colors py-2 border-b border-outline-variant/10 flex items-center gap-2">
+      <span class="material-symbols-outlined text-xl">mail</span> Correo Electrónico
+    </a>
+    <a href="tel:281-616-7213" class="hover:text-primary transition-colors py-2 border-b border-outline-variant/10 flex items-center gap-2">
+      <span class="material-symbols-outlined text-xl">phone</span> 281-616-7213
+    </a>
+    <a href="index.html" class="flex items-center gap-2 text-primary hover:text-secondary font-label-bold text-label-bold uppercase py-2 border-b border-outline-variant/10">
+      <span class="material-symbols-outlined text-xl">language</span>
+      <span>English (EN)</span>
+    </a>
+  </nav>
+  <button id="mobile-menu-quote-btn" class="w-full bg-secondary-container text-on-secondary-container px-4 py-3 font-button text-button rounded uppercase shadow-[0_2px_0_0_#5C4B32] active:translate-y-[2px] active:shadow-none transition-all mt-auto text-center">
+    COTIZE GRATIS
+  </button>
+</dialog>
+
+<!-- Hero Section -->
+<section class="relative w-full h-[85vh] min-h-[600px] flex items-center justify-center">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<img alt="Fondo de héroe que muestra un trabajo de techado profesional en Houston" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyOoJ7TOG0siyskXlA-Hx3upC3Liez3IgBCyoKzs48wd4rXEdVJwWBCBO2DJKCW7B9uK9S4TB8iTtVq32xdhTtGqwyB5IUO7MEfo-Ax_Akmz4Bl-NLZ9LeTbbsRGW9VAALzXFwWj9QU9YDDKgny7uTWUgTMBd2f56Ubi9xm9t--purvVod4TkU7BfuDr3hTZrqSefnE_yPvI4yw3ycZ4H2tpJGFxptaE4EL2BO5wuk_Mg9etfXuvglfQ">
+<!-- Overlay to ensure text readability -->
+<div class="absolute inset-0 bg-slate-charcoal/60 mix-blend-multiply"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-charcoal via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max px-gutter mx-auto flex flex-col items-center md:items-start text-center md:text-left gap-6 mt-16 md:mt-0">
+<!-- Logo Injection -->
+<div class="w-48 md:w-64 mb-4 bg-surface/90 p-4 rounded shadow-md border-2 border-primary-container">
+<img alt="Logotipo de Roof Busters" class="w-full h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8b-N8NtcUaBro1xiRXuiAYcnCzqI-wE8O4Lc6zkDis3qIlbr71UcBZgDmpcaT4EqE4JwgoqZ9SFgoelTj4OnFVUv_ScUmvLK2mMTMrtvo6mkXVb77hHUaTMKIj1n5ptocTIq63ugVi__sie5JO2SeVnRAv5MtpFYsLA8yT3ixs_0tlJlqymHpfoU9whkcXc6nD7YG7tNALctB2_7ZnvBcpSzFVEMNnlEWtGYmzRANqbhX8rwsy6tjUVcKrdJgEa0oWgw">
+</div>
+<h1 class="text-headline-lg-mobile md:text-display-lg font-headline-lg-mobile md:font-display-lg text-surface-white uppercase max-w-3xl drop-shadow-lg">
+                Expertos en Techos de Confianza en Houston
+            </h1>
+<p class="text-body-lg font-body-lg text-surface-container-high max-w-2xl drop-shadow-md">
+                Artesanía de Calidad. Protección de Por Vida. Construimos techos que resisten el clima de Texas.
+            </p>
+<div class="mt-4 flex flex-col sm:flex-row gap-4 w-full md:w-auto">
+<button class="open-quote-btn bg-secondary-container text-on-secondary-container w-full sm:w-auto px-8 py-4 font-button text-button rounded uppercase shadow-[0_4px_0_0_#693a00] active:translate-y-[4px] active:shadow-none transition-all">
+                    COTIZE GRATIS
+                </button>
+<a class="flex items-center justify-center gap-2 bg-primary text-on-primary w-full sm:w-auto px-8 py-4 font-button text-button rounded uppercase shadow-[0_4px_0_0_#141f00] active:translate-y-[4px] active:shadow-none transition-all" href="tel:281-616-7213">
+<span class="material-symbols-outlined">call</span>
+                    281-616-7213
+                </a>
+</div>
+</div>
+</section>
+<!-- Trust Bar -->
+<section class="bg-surface-container-highest border-b-2 border-outline-variant py-4">
+<div class="max-w-container-max mx-auto px-gutter flex flex-wrap justify-center md:justify-around items-center gap-4 md:gap-8">
+<div class="flex items-center gap-2 text-primary font-label-bold text-label-bold uppercase bg-surface px-4 py-2 rounded shadow-sm border border-outline-variant">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">verified</span>
+                Licenciado y Asegurado
+            </div>
+<div class="flex items-center gap-2 text-primary font-label-bold text-label-bold uppercase bg-surface px-4 py-2 rounded shadow-sm border border-outline-variant">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">family_home</span>
+                Empresa Familiar
+            </div>
+<div class="flex items-center gap-2 text-primary font-label-bold text-label-bold uppercase bg-surface px-4 py-2 rounded shadow-sm border border-outline-variant">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+                Los Más Valorados en Houston
+            </div>
+</div>
+</section>
+<!-- Services Section (Bento-inspired Grid) -->
+<section id="services" class="py-section-padding-mobile md:py-section-padding-desktop bg-surface max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-12">
+<h2 class="text-headline-md font-headline-md text-primary uppercase mb-4">Nuestros Servicios Principales</h2>
+<div class="w-24 h-1 bg-secondary-container mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Service Card 1 -->
+<div data-service-card data-service="replacement" class="group relative bg-surface-container-lowest border border-asphalt-gray/20 rounded p-6 flex flex-col gap-4 hover:shadow-[4px_4px_0_0_#2C3439] hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+<div class="w-12 h-12 bg-primary-container text-on-primary-container flex items-center justify-center rounded">
+<span class="material-symbols-outlined text-[32px]">home_repair_service</span>
+</div>
+<h3 class="text-body-lg font-bold text-slate-charcoal">Reemplazo de Techo</h3>
+<p class="text-body-md text-on-surface-variant flex-grow">
+                    Desmantelamiento completo e instalación experta con tejas arquitectónicas de primera calidad diseñadas para máxima durabilidad.
+                </p>
+<div class="w-8 h-8 rounded-full border border-outline flex items-center justify-center group-hover:bg-primary group-hover:text-surface-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div data-service-card data-service="repair" class="group relative bg-surface-container-lowest border border-asphalt-gray/20 rounded p-6 flex flex-col gap-4 hover:shadow-[4px_4px_0_0_#2C3439] hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+<div class="w-12 h-12 bg-secondary-container text-on-secondary-container flex items-center justify-center rounded">
+<span class="material-symbols-outlined text-[32px]">warning</span>
+</div>
+<h3 class="text-body-lg font-bold text-slate-charcoal">Reparaciones de Emergencia</h3>
+<p class="text-body-md text-on-surface-variant flex-grow">
+                    Respuesta rápida para detener filtraciones y asegurar su hogar inmediatamente después de daños inesperados.
+                </p>
+<div class="w-8 h-8 rounded-full border border-outline flex items-center justify-center group-hover:bg-primary group-hover:text-surface-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div data-service-card data-service="inspection" class="group relative bg-surface-container-lowest border border-asphalt-gray/20 rounded p-6 flex flex-col gap-4 hover:shadow-[4px_4px_0_0_#2C3439] hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+<div class="w-12 h-12 bg-primary text-on-primary flex items-center justify-center rounded">
+<span class="material-symbols-outlined text-[32px]">storm</span>
+</div>
+<h3 class="text-body-lg font-bold text-slate-charcoal">Inspección de Daños por Tormentas</h3>
+<p class="text-body-md text-on-surface-variant flex-grow">
+                    Inspecciones exhaustivas y documentadas tras granizo o viento para facilitar reclamaciones de seguros precisas.
+                </p>
+<div class="w-8 h-8 rounded-full border border-outline flex items-center justify-center group-hover:bg-primary group-hover:text-surface-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 4 -->
+<div data-service-card data-service="commercial" class="group relative bg-surface-container-lowest border border-asphalt-gray/20 rounded p-6 flex flex-col gap-4 hover:shadow-[4px_4px_0_0_#2C3439] hover:-translate-y-1 transition-all duration-300 lg:col-span-1 md:col-span-2 cursor-pointer">
+<div class="w-12 h-12 bg-surface-variant text-on-surface-variant flex items-center justify-center rounded border border-outline-variant">
+<span class="material-symbols-outlined text-[32px]">domain</span>
+</div>
+<h3 class="text-body-lg font-bold text-slate-charcoal">Techos Comerciales</h3>
+<p class="text-body-md text-on-surface-variant flex-grow">
+                    Techos planos, TPO y revestimientos elastoméricos diseñados para propiedades comerciales de alta resistencia.
+                </p>
+<div class="w-8 h-8 rounded-full border border-outline flex items-center justify-center group-hover:bg-primary group-hover:text-surface-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact CTA Section -->
+<section class="bg-primary text-on-primary py-section-padding-mobile md:py-section-padding-desktop border-y-4 border-secondary-container">
+<div class="max-w-container-max mx-auto px-gutter text-center flex flex-col items-center gap-6">
+<h2 class="text-headline-md font-headline-md uppercase">¿Listo para Asegurar su Techo?</h2>
+<p class="text-body-lg font-body-lg text-primary-fixed-dim max-w-2xl">
+                No espere a que una filtración se convierta en un desastre. Contacte a Roof Busters hoy para una evaluación completa.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 mt-4 w-full md:w-auto">
+<button class="open-quote-btn bg-secondary-container text-on-secondary-container w-full sm:w-auto px-8 py-4 font-button text-button rounded uppercase shadow-[0_4px_0_0_#693a00] active:translate-y-[4px] active:shadow-none transition-all" data-service="inspection">
+                    SOLICITAR INSPECCIÓN
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer JSON Component -->
+<footer class="bg-slate-charcoal w-full py-section-padding-mobile md:py-section-padding-desktop border-t-2 border-primary">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter px-gutter max-w-container-max mx-auto text-surface-white">
+<!-- Brand Column -->
+<div class="flex flex-col gap-4">
+<span class="text-headline-md font-headline-md font-black text-primary-fixed uppercase">Roof Busters, LLC</span>
+<p class="text-body-md font-body-md text-surface-container-high max-w-xs">
+                    La autoridad de Houston en soluciones de techado residencial y comercial. Construido fuerte. Construido bien.
+                </p>
+</div>
+<!-- Contact Links -->
+<div class="flex flex-col gap-4">
+<h4 class="text-label-bold font-label-bold text-secondary-fixed uppercase tracking-wider">Contáctenos</h4>
+<ul class="flex flex-col gap-3">
+<li class="">
+<a class="text-surface-container-high hover:text-secondary-fixed-dim underline transition-all flex items-center gap-2" href="mailto:info@roofbusterstx.com">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+                            info@roofbusterstx.com
+                        </a>
+</li>
+<li class="">
+<a class="text-surface-container-high hover:text-secondary-fixed-dim underline transition-all flex items-center gap-2" href="tel:281-616-7213">
+<span class="material-symbols-outlined text-[20px]">phone</span>
+                            281-616-7213
+                        </a>
+</li>
+<li class="">
+<div class="text-surface-container-high flex items-start gap-2">
+<span class="material-symbols-outlined text-[20px] mt-1">location_on</span>
+<span class="">16526 Park Row Blvd,<br>Houston, TX 77084</span>
+</div>
+</li>
+</ul>
+</div>
+<!-- Quick Action / Trust -->
+<div class="flex flex-col gap-4 md:items-end">
+<img alt="Logotipo de Roof Busters" class="w-32 bg-surface p-2 rounded hidden md:block" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpuG0LxMHyzuiDlq4bZpykie2xlVPqDn6bjonJV-qzsQe394uw10GWjfiiDnJuqBwU30lqfmMB8dP0cl8UUaHnFRyMz_zN8-fUFjzUPnRqyF5INymi9VK2axdUBhajLqceZ2Zd3ktnR2w9llbLT04e03juVQ_x8z2sIj4fMCMTVwijEAL6rbhSsjUJRbwVNKnqwa71dMPZBpV3uvjIWmugq12iW68b1NODcZCefR0iB6ZD11IFV0c2kTI1bXQWkM5NPpU">
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-outline-variant/30 text-center px-gutter">
+<p class="text-body-md font-body-md text-surface-container-high">© 2026 Roof Busters, LLC. Todos los derechos reservados.</p>
+</div>
+</footer>
+
+<!-- Quote Request Modal Dialog -->
+<dialog id="quote-modal" class="rounded-xl border-2 border-slate-charcoal bg-surface p-6 shadow-2xl w-full max-w-lg overflow-y-auto max-h-[90vh] backdrop:bg-slate-charcoal/60 backdrop:backdrop-blur-sm z-50">
+  <div class="flex justify-between items-center pb-4 border-b border-outline-variant mb-6">
+    <h3 class="text-headline-md font-headline-md text-primary uppercase text-2xl" id="modal-title">Solicite una Cotización Gratis</h3>
+    <button id="close-quote-btn" class="text-primary flex items-center justify-center p-1 hover:bg-surface-container rounded transition-colors">
+      <span class="material-symbols-outlined text-[28px]">close</span>
+    </button>
+  </div>
+  
+  <form id="quote-form" class="flex flex-col gap-4 text-slate-charcoal">
+    <div class="flex flex-col gap-1">
+      <label for="quote-name" class="font-label-bold text-label-bold uppercase text-xs text-primary">Nombre Completo *</label>
+      <input type="text" id="quote-name" name="name" required placeholder="Juan Pérez" 
+        class="border border-outline rounded p-3 bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary w-full text-body-md">
+    </div>
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div class="flex flex-col gap-1">
+        <label for="quote-phone" class="font-label-bold text-label-bold uppercase text-xs text-primary">Número de Teléfono *</label>
+        <input type="tel" id="quote-phone" name="phone" required placeholder="(281) 555-0199" 
+          class="border border-outline rounded p-3 bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary w-full text-body-md">
+      </div>
+      <div class="flex flex-col gap-1">
+        <label for="quote-email" class="font-label-bold text-label-bold uppercase text-xs text-primary">Correo Electrónico *</label>
+        <input type="email" id="quote-email" name="email" required placeholder="juan@ejemplo.com" 
+          class="border border-outline rounded p-3 bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary w-full text-body-md">
+      </div>
+    </div>
+    
+    <div class="flex flex-col gap-1">
+      <label for="quote-address" class="font-label-bold text-label-bold uppercase text-xs text-primary">Dirección de la Propiedad</label>
+      <input type="text" id="quote-address" name="address" placeholder="123 Main St, Houston, TX 77002" 
+        class="border border-outline rounded p-3 bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary w-full text-body-md">
+    </div>
+    
+    <div class="flex flex-col gap-1">
+      <label for="quote-service" class="font-label-bold text-label-bold uppercase text-xs text-primary">Servicio Necesitado *</label>
+      <select id="quote-service" name="service" required 
+        class="border border-outline rounded p-3 bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary w-full text-body-md">
+        <option value="" disabled selected>Seleccione un Servicio</option>
+        <option value="replacement">Reemplazo de Techo</option>
+        <option value="repair">Reparaciones de Emergencia</option>
+        <option value="inspection">Inspección de Daños por Tormenta</option>
+        <option value="commercial">Techos Comerciales</option>
+        <option value="other">Otro Servicio de Techos</option>
+      </select>
+    </div>
+    
+    <div class="flex flex-col gap-1">
+      <label for="quote-message" class="font-label-bold text-label-bold uppercase text-xs text-primary">Detalles del Proyecto</label>
+      <textarea id="quote-message" name="message" rows="3" placeholder="Cuéntenos sobre sus necesidades de techado..." 
+        class="border border-outline rounded p-3 bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary w-full text-body-md resize-none"></textarea>
+    </div>
+    
+    <button type="submit" id="submit-quote-btn" class="w-full bg-secondary-container text-on-secondary-container py-4 font-button text-button rounded uppercase shadow-[0_4px_0_0_#693a00] active:translate-y-[4px] active:shadow-none hover:brightness-105 transition-all mt-2 flex items-center justify-center gap-2">
+      <span>Enviar Solicitud</span>
+    </button>
+  </form>
+
+  <!-- Success State Container -->
+  <div id="quote-success" class="hidden flex-col items-center text-center gap-4 py-8">
+    <span class="material-symbols-outlined text-primary text-[64px] bg-primary-fixed p-4 rounded-full" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+    <h4 class="text-headline-md font-headline-md text-primary uppercase text-2xl">¡Gracias!</h4>
+    <p class="text-body-md text-on-surface-variant max-w-xs">
+      Hemos recibido su solicitud. Nuestro equipo de techado en Houston se comunicará con usted dentro de las próximas 24 horas.
+    </p>
+    <button id="close-success-btn" class="bg-slate-charcoal text-surface-white px-6 py-3 font-button text-button rounded uppercase shadow-[0_2px_0_0_#1b1c18] active:translate-y-[2px] active:shadow-none transition-all mt-4">
+      Cerrar Ventana
+    </button>
+  </div>
+</dialog>
+
+<!-- Toast Container -->
+<div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+<!-- Client-side Interactive Script -->
+<script>
+  // Mobile Nav Drawer Toggle
+  const mobileNav = document.getElementById('mobile-nav');
+  const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+  const closeMobileMenuBtn = document.getElementById('close-mobile-menu-btn');
+
+  mobileMenuBtn.addEventListener('click', () => {
+    mobileNav.showModal();
+  });
+  closeMobileMenuBtn.addEventListener('click', () => {
+    mobileNav.close();
+  });
+
+  // Mobile nav links closing drawer
+  document.querySelectorAll('#mobile-nav nav a').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileNav.close();
+    });
+  });
+
+  // Quote Modal Dialog Toggles
+  const quoteModal = document.getElementById('quote-modal');
+  const quoteForm = document.getElementById('quote-form');
+  const quoteSuccess = document.getElementById('quote-success');
+  const quoteService = document.getElementById('quote-service');
+
+  // Trigger Quote modal from buttons
+  document.querySelectorAll('.open-quote-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      quoteForm.style.display = 'flex';
+      quoteSuccess.classList.add('hidden');
+      quoteForm.reset();
+
+      const service = btn.getAttribute('data-service');
+      if (service) {
+        quoteService.value = service;
+      }
+      quoteModal.showModal();
+    });
+  });
+
+  // Trigger Quote modal from Service Bento Cards
+  document.querySelectorAll('[data-service-card]').forEach(card => {
+    card.addEventListener('click', () => {
+      quoteForm.style.display = 'flex';
+      quoteSuccess.classList.add('hidden');
+      quoteForm.reset();
+
+      const service = card.getAttribute('data-service');
+      if (service) {
+        quoteService.value = service;
+      }
+      quoteModal.showModal();
+    });
+  });
+
+  // Mobile menu Quote button
+  document.getElementById('mobile-menu-quote-btn').addEventListener('click', () => {
+    mobileNav.close();
+    quoteForm.style.display = 'flex';
+    quoteSuccess.classList.add('hidden');
+    quoteForm.reset();
+    quoteModal.showModal();
+  });
+
+  // Close buttons for modal
+  document.getElementById('close-quote-btn').addEventListener('click', () => {
+    quoteModal.close();
+  });
+  document.getElementById('close-success-btn').addEventListener('click', () => {
+    quoteModal.close();
+  });
+
+  // Fallback for light dismiss (closing dialog when clicking outside the content)
+  function registerLightDismiss(dialogElement) {
+    dialogElement.addEventListener('click', (event) => {
+      if (event.target !== dialogElement) return;
+      const rect = dialogElement.getBoundingClientRect();
+      const isInside = (
+        rect.top <= event.clientY &&
+        event.clientY <= rect.top + rect.height &&
+        rect.left <= event.clientX &&
+        event.clientX <= rect.left + rect.width
+      );
+      if (!isInside) {
+        dialogElement.close();
+      }
+    });
+  }
+  registerLightDismiss(mobileNav);
+  registerLightDismiss(quoteModal);
+
+  // Form submission validation & simulated response
+  quoteForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    const submitBtn = document.getElementById('submit-quote-btn');
+    const originalContent = submitBtn.innerHTML;
+
+    // Loading State
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = `
+      <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-on-secondary-container inline-block" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+      </svg>
+      <span>Enviando Solicitud...</span>
+    `;
+
+    setTimeout(() => {
+      // Transition to success state
+      quoteForm.style.display = 'none';
+      quoteSuccess.classList.remove('hidden');
+
+      // Reset button state
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalContent;
+
+      // Toast notification
+      showToast('¡La solicitud de cotización se envió con éxito!', 'success');
+    }, 1200);
+  });
+
+  // Toast message system
+  function showToast(message, type = 'success') {
+    const container = document.getElementById('toast-container');
+    const toast = document.createElement('div');
+    toast.className = `toast flex items-center gap-2 bg-slate-charcoal text-surface-white border-2 border-primary p-4 rounded shadow-xl text-body-md font-bold mb-2 transition-all`;
+
+    const icon = type === 'success' ? 'check_circle' : 'warning';
+    const iconColor = type === 'success' ? 'text-primary-fixed' : 'text-error-container';
+
+    toast.innerHTML = `
+      <span class="material-symbols-outlined ${iconColor}" style="font-variation-settings: 'FILL' 1;">${icon}</span>
+      <span>${message}</span>
+    `;
+
+    container.appendChild(toast);
+
+    setTimeout(() => {
+      toast.remove();
+    }, 4000);
+  }
+</script>
+
+</body></html>
