@@ -9,9 +9,26 @@
 }
 
 /* ----------------------------------------------------------
-   Slide-over menu transition using modern CSS @starting-style
+   Slide-over menu — positioning owned by CSS, NOT Tailwind
+   (Tailwind's `fixed` class on a <dialog> prevents the browser
+    from hiding it when closed; keep all layout here instead)
    ---------------------------------------------------------- */
 #mobile-nav {
+    /* Layout & positioning */
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 20rem;          /* w-80 */
+    max-width: 85vw;
+    height: 100vh;
+    max-height: 100vh;
+    margin: 0;
+    padding: 1.5rem;       /* p-6 */
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;           /* gap-6 */
+
+    /* Slide-in transition */
     transform: translateX(100%);
     transition: transform 0.3s ease,
                 display 0.3s ease allow-discrete,
