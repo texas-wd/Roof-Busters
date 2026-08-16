@@ -10,11 +10,11 @@
 
 /* ----------------------------------------------------------
    Slide-over menu — positioning owned by CSS, NOT Tailwind
-   (Tailwind's `fixed` class on a <dialog> prevents the browser
-    from hiding it when closed; keep all layout here instead)
+   NOTE: display:flex must NOT be set on the closed state or it
+   overrides the browser's native display:none for <dialog>.
    ---------------------------------------------------------- */
 #mobile-nav {
-    /* Layout & positioning */
+    /* Positioning only — no display property here */
     position: fixed;
     top: 0;
     right: 0;
@@ -24,9 +24,6 @@
     max-height: 100vh;
     margin: 0;
     padding: 1.5rem;       /* p-6 */
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;           /* gap-6 */
 
     /* Slide-in transition */
     transform: translateX(100%);
@@ -35,6 +32,10 @@
                 overlay 0.3s ease allow-discrete;
 }
 #mobile-nav[open] {
+    /* Layout applied only when open so display:none isn't overridden */
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
     transform: translateX(0);
 }
 @starting-style {
